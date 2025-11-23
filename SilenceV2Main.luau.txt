@@ -83,7 +83,7 @@ local StatsTab = window:AddTab("Stats")
 local infoTab = window:AddTab("Info")
 KillingTab:Show()
 
-infoTab:AddLabel("Made by Henne ♥️").TextSize = 20
+infoTab:AddLabel("صنع من يوسف").TextSize = 20
 infoTab:AddLabel("Official Discord: discord.gg/silencev1")
 infoTab:AddButton("Copy Discord Invite", function()
     local link = "https://discord.gg/9eFf93Kg8D"
